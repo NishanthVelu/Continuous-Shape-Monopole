@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Historical archive
+archive/
+
+# Generated output
+outputs/
+
+# Large geometry datasets
+data/**/*.npz
+data/**/*.pkl
+data/**/*.sqlite3
+
+# Historical and processed datasets
+data/diverse_shape_monopole_runs/
+data/processed/
+
+# Generated reports and visualizations
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.html
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

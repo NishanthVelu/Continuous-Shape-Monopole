@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "generator": "csm_exhaustive_serpentine_v1",
+  "search_space": "Finite three-pass serpentine template: (30,12)->(5,12)->(5,14)->(54,14)->(54,17)->(5,17), with four independently varied breadth regions (1..4 cells). Unique final binary masks.",
+  "enumeration_complete": true,
+  "unique_valid_geometry_count": 6,
+  "elapsed_seconds": 0.179,
+  "duplicate_final_masks_removed": true,
+  "scope_warning": "Exhaustive only for the explicitly defined three-pass template and four breadth regions; not every conceivable grid path.",
+  "outputs": [
+    "geometries.npz",
+    "geometry_metadata.csv",
+    "generation_report.json",
+    "plots/"
+  ]
+}
